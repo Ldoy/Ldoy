@@ -6,7 +6,7 @@ I turn operational bottlenecks into working systems—and help people adopt them
 
 My path has taken me from education operations and corporate Swift/iOS training to business development and hands-on solution delivery. I care about whether technology helps people do their work better, and stay involved through implementation and adoption.
 
-[LinkedIn](https://www.linkedin.com/in/joylee24/) · [Email](mailto:leedoy7989@gmail.com) · [Technical writing](https://velog.io/@catcota/posts)
+[LinkedIn](https://www.linkedin.com/in/joylee24/) · [Email](mailto:leedoy7989@gmail.com)
 
 ## Selected impact
 
